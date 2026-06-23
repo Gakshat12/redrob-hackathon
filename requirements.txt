@@ -1,0 +1,10 @@
+pandas
+numpy
+tqdm
+jupyter
+ipykernel
+python-docx
+matplotlib
+seaborn
+ipykernel
+streamlit

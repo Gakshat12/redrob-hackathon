@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+data/candidates.jsonl
+.ipynb_checkpoints/
+
+*.pyc
+*.pyo
+
+.env
+
+outputs/*.xlsx
+outputs/*.csv
